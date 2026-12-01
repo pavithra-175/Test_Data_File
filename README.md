@@ -13,5 +13,5 @@ Subtraction (-): Calculate Mark Difference.
 
 Excel Formulas
 Total Marks: =C2+D2
-Mark Difference: =C2-D2
+Mark Difference: =C2-D2 
 
